@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BestGames - Светлая тема</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="light-theme">
+    <input type="checkbox" id="burger-toggle" style="display: none;">
+    
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <div class="logo__icon">🎮</div>
+                    BestGames
+                </a>
+                
+                <nav class="nav">
+                    <a href="#search" class="nav__link">🔍 Поиск</a>
+                    <a href="login.html" class="nav__link">Войти</a>
+                    <a href="profile.html" class="nav__link">Личный кабинет</a>
+                    <a href="catalog.html" class="nav__link">Каталог игр</a>
+                    <a href="index.html" class="nav__link">🌙 Тёмная тема</a>
+                </nav>
+
+                <label for="burger-toggle" class="burger">
+                    <span></span><span></span><span></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <a href="#search" class="nav__link">🔍 Поиск</a>
+        <a href="login.html" class="nav__link">Войти</a>
+        <a href="profile.html" class="nav__link">Личный кабинет</a>
+        <a href="catalog.html" class="nav__link">Каталог игр</a>
+        <a href="index.html" class="nav__link">🌙 Тёмная тема</a>
+    </div>
+    <label for="burger-toggle" class="menu-overlay"></label>
+
+    <main>
+        <div class="container">
+            <div class="slider">
+                <div class="slider__container">
+                    <div class="slider__wrapper">
+                        <div class="slider__slide">
+                            <div class="slider__img">🎮 Cyberpunk 2077</div>
+                            <div class="slider__content">
+                                <h3 class="slider__title">Cyberpunk 2077</h3>
+                                <p>Откройте для себя будущее с открытым миром</p>
+                                <div class="slider__price">29.99 $</div>
+                                <a href="catalog.html" class="btn btn--primary">Подробнее →</a>
+                            </div>
+                        </div>
+                        <div class="slider__slide">
+                            <div class="slider__img">⚔️ Elden Ring</div>
+                            <div class="slider__content">
+                                <h3 class="slider__title">Elden Ring</h3>
+                                <p>Легендарная RPG от Hidetaka Miyazaki</p>
+                                <div class="slider__price">49.99 $</div>
+                                <a href="catalog.html" class="btn btn--primary">Подробнее →</a>
+                            </div>
+                        </div>
+                        <div class="slider__slide">
+                            <div class="slider__img">🐺 The Witcher 3</div>
+                            <div class="slider__content">
+                                <h3 class="slider__title">The Witcher 3</h3>
+                                <p>Готическая сага о ведьмаке</p>
+                                <div class="slider__price">19.99 $</div>
+                                <a href="catalog.html" class="btn btn--primary">Подробнее →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider__indicators">
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="container" id="search">
+            <div class="search-section">
+                <h2>Быстрый поиск по жанрам</h2>
+                <form class="search-box" action="catalog.html" method="get">
+                    <input type="text" name="genre" placeholder="RPG, Шутер, Стратегия...">
+                    <button type="submit" class="btn btn--primary">Найти</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="features">
+                <div class="feature">
+                    <div class="feature__icon">💰</div>
+                    <h3 class="feature__title">Привлекательные цены</h3>
+                    <p class="feature__text">Лучшие предложения на рынке</p>
+                </div>
+                <div class="feature">
+                    <div class="feature__icon">🎁</div>
+                    <h3 class="feature__title">Ежемесячные акции</h3>
+                    <p class="feature__text">Скидки до 80%</p>
+                </div>
+                <div class="feature">
+                    <div class="feature__icon">🕒</div>
+                    <h3 class="feature__title">Круглосуточная поддержка</h3>
+                    <p class="feature__text">24/7 помощь</p>
+                </div>
+                <div class="feature">
+                    <div class="feature__icon">⚡</div>
+                    <h3 class="feature__title">Быстрая покупка</h3>
+                    <p class="feature__text">Мгновенная выдача ключей</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2>🔥 Популярные игры</h2>
+            <div class="games-grid">
+                <a href="catalog.html" class="game-card">
+                    <div class="game-card__img">🌌</div>
+                    <div class="game-card__info">
+                        <div class="game-card__title">Starfield</div>
+                        <div class="game-card__genre">RPG | Bethesda</div>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <div class="game-card__price">59.99 $</div>
+                        <span class="btn btn--outline">Купить →</span>
+                    </div>
+                </a>
+                <a href="catalog.html" class="game-card">
+                    <div class="game-card__img">🔫</div>
+                    <div class="game-card__info">
+                        <div class="game-card__title">Call of Duty</div>
+                        <div class="game-card__genre">Shooter | Activision</div>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <div class="game-card__price">49.99 $</div>
+                        <span class="btn btn--outline">Купить →</span>
+                    </div>
+                </a>
+                <a href="catalog.html" class="game-card">
+                    <div class="game-card__img">⚡</div>
+                    <div class="game-card__info">
+                        <div class="game-card__title">Hogwarts Legacy</div>
+                        <div class="game-card__genre">Adventure | Avalanche</div>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <div class="game-card__price">54.99 $</div>
+                        <span class="btn btn--outline">Купить →</span>
+                    </div>
+                </a>
+                <a href="catalog.html" class="game-card">
+                    <div class="game-card__img">🐉</div>
+                    <div class="game-card__info">
+                        <div class="game-card__title">Baldur's Gate 3</div>
+                        <div class="game-card__genre">RPG | Larian</div>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <div class="game-card__price">49.99 $</div>
+                        <span class="btn btn--outline">Купить →</span>
+                    </div>
+                </a>
+                <a href="catalog.html" class="game-card">
+                    <div class="game-card__img">⚽</div>
+                    <div class="game-card__info">
+                        <div class="game-card__title">FIFA 24</div>
+                        <div class="game-card__genre">Simulator | EA Sports</div>
+                        <div class="rating">⭐⭐⭐☆☆</div>
+                        <div class="game-card__price">39.99 $</div>
+                        <span class="btn btn--outline">Купить →</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="partners">
+                <div class="partner-logo">🎮 Nvidia</div>
+                <div class="partner-logo">🕹️ AMD</div>
+                <div class="partner-logo">💾 Steam</div>
+                <div class="partner-logo">🎧 Razer</div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <h4>Контакты</h4>
+                    <p>📞 8-800-999-55-99</p>
+                    <p>✉️ bel@games.ru</p>
+                </div>
+                <div class="footer__col">
+                    <h4>Клиентам</h4>
+                    <a href="#">Доставка</a>
+                    <a href="#">Возврат</a>
+                </div>
+                <div class="footer__col">
+                    <h4>Партнёрам</h4>
+                    <a href="#">Сотрудничество</a>
+                    <a href="#">Реклама</a>
+                </div>
+                <div class="footer__col">
+                    <h4>О нас</h4>
+                    <a href="#">Контакты</a>
+                    <a href="#">Вакансии</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2025 BestGames — Маркетплейс компьютерных игр</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

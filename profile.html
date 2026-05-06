@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - BestGames</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <input type="checkbox" id="burger-toggle" style="display: none;">
+    
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <div class="logo__icon">🎮</div>
+                    BestGames
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav__link">Главная</a>
+                    <a href="catalog.html" class="nav__link">Каталог</a>
+                    <a href="profile.html" class="nav__link">Профиль</a>
+                    <a href="login.html" class="nav__link">Выйти</a>
+                    <a href="index_light.html" class="nav__link">☀️ Светлая тема</a>
+                </nav>
+
+                <label for="burger-toggle" class="burger">
+                    <span></span><span></span><span></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="catalog.html" class="nav__link">Каталог</a>
+        <a href="profile.html" class="nav__link">Профиль</a>
+        <a href="login.html" class="nav__link">Выйти</a>
+        <a href="index_light.html" class="nav__link">☀️ Светлая тема</a>
+    </div>
+    <label for="burger-toggle" class="menu-overlay"></label>
+
+    <main class="container">
+        <div class="profile-grid">
+            <div class="profile-card">
+                <h2>👤 Информация о пользователе</h2>
+                <div class="info-row"><strong>E-mail:</strong> ivan.gamer@example.com</div>
+                <div class="info-row"><strong>Фамилия:</strong> Иванов</div>
+                <div class="info-row"><strong>Имя:</strong> Иван</div>
+                <div class="info-row"><strong>Дата рождения:</strong> 15.03.1995</div>
+                <div class="info-row"><strong>Телефон:</strong> +7 (999) 123-45-67</div>
+            </div>
+
+            <div class="profile-card">
+                <h2>📜 История покупок</h2>
+                <table class="history-table">
+                    <thead>
+                        <tr><th>Дата</th><th>Название</th><th>Стоимость</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>15.01.2025</td><td>Cyberpunk 2077</td><td>29.99 $</td></tr>
+                        <tr><td>02.02.2025</td><td>Elden Ring</td><td>49.99 $</td></tr>
+                        <tr><td>10.03.2025</td><td>Скин "Dragon Slayer"</td><td>9.99 $</td></tr>
+                        <tr><td>20.03.2025</td><td>The Witcher 3</td><td>19.99 $</td></tr>
+                    </tbody>
+                </table>
+
+                <div class="settings-group">
+                    <h2>⚙️ Настройки профиля</h2>
+                    <button class="btn btn--outline" onclick="alert('Функция смены пароля (демо)')">Сменить пароль</button>
+                    <div class="theme-switch">
+                        <span>🌓 Тема оформления</span>
+                        <a href="index_light.html" class="btn btn--outline">Светлая тема</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__bottom">
+                <p>© 2025 BestGames — Личный кабинет</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

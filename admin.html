@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель - BestGames</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <input type="checkbox" id="burger-toggle" style="display: none;">
+    
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <div class="logo__icon">🎮</div>
+                    BestGames
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav__link">Главная</a>
+                    <a href="catalog.html" class="nav__link">Каталог</a>
+                    <a href="admin.html" class="nav__link">Админ-панель</a>
+                    <a href="login.html" class="nav__link">Выйти</a>
+                    <a href="index_light.html" class="nav__link">☀️ Светлая тема</a>
+                </nav>
+
+                <label for="burger-toggle" class="burger">
+                    <span></span><span></span><span></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="catalog.html" class="nav__link">Каталог</a>
+        <a href="admin.html" class="nav__link">Админ-панель</a>
+        <a href="login.html" class="nav__link">Выйти</a>
+        <a href="index_light.html" class="nav__link">☀️ Светлая тема</a>
+    </div>
+    <label for="burger-toggle" class="menu-overlay"></label>
+
+    <main class="admin-page">
+        <div class="admin-card">
+            <h1>➕ Добавление новой игры</h1>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label>Название игры *</label>
+                    <input type="text" placeholder="例如: Starfield" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Жанр *</label>
+                    <select required>
+                        <option value="">Выберите жанр</option>
+                        <option>RPG</option>
+                        <option>Shooter</option>
+                        <option>Adventure</option>
+                        <option>Simulator</option>
+                        <option>Strategy</option>
+                        <option>Horror</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Изображение (URL или эмодзи)</label>
+                    <input type="text" placeholder="🎮 или https://example.com/image.jpg">
+                </div>
+                
+                <div class="form-group">
+                    <label>Компания-разработчик *</label>
+                    <input type="text" placeholder="Bethesda, CD Projekt..." required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Описание</label>
+                    <textarea rows="4" placeholder="Краткое описание игры..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>Стоимость ($) *</label>
+                    <input type="number" step="0.01" placeholder="49.99" required>
+                </div>
+                
+                <button type="submit" class="btn btn--primary" style="width: 100%;">Добавить игру</button>
+            </form>
+            
+            <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border);">
+                <p style="color: var(--text-secondary); font-size: 14px; text-align: center;">
+                    ⚠️ Для добавления игры заполните все обязательные поля
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__bottom">
+                <p>© 2025 BestGames — Административная панель</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

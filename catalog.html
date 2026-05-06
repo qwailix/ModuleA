@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог игр - BestGames</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <input type="checkbox" id="burger-toggle" style="display: none;">
+    <input type="checkbox" id="mobile-filter-toggle" style="display: none;">
+    
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <div class="logo__icon">🎮</div>
+                    BestGames
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav__link">Главная</a>
+                    <a href="catalog.html" class="nav__link">Каталог</a>
+                    <a href="login.html" class="nav__link">Войти</a>
+                    <a href="profile.html" class="nav__link">Профиль</a>
+                    <a href="index_light.html" class="nav__link">☀️ Светлая тема</a>
+                </nav>
+
+                <label for="burger-toggle" class="burger">
+                    <span></span><span></span><span></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="catalog.html" class="nav__link">Каталог</a>
+        <a href="login.html" class="nav__link">Войти</a>
+        <a href="profile.html" class="nav__link">Профиль</a>
+        <a href="index_light.html" class="nav__link">☀️ Светлая тема</a>
+    </div>
+    <label for="burger-toggle" class="menu-overlay"></label>
+
+    <main class="container">
+        <label for="mobile-filter-toggle" class="mobile-filter-btn">🔍 Показать фильтры</label>
+        
+        <div class="catalog-layout">
+            <aside class="filter-sidebar">
+                <h3>Фильтр по жанрам</h3>
+                <div class="filter-group">
+                    <select id="genreFilter" onchange="filterGames(this.value)">
+                        <option value="all">Все игры</option>
+                        <option value="RPG">RPG</option>
+                        <option value="Shooter">Шутер</option>
+                        <option value="Adventure">Приключения</option>
+                        <option value="Simulator">Симулятор</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <h4>Цена</h4>
+                    <select onchange="filterGamesByPrice(this.value)">
+                        <option value="all">Любая</option>
+                        <option value="0-20">до 20 $</option>
+                        <option value="20-50">20 - 50 $</option>
+                        <option value="50+">от 50 $</option>
+                    </select>
+                </div>
+            </aside>
+
+            <div class="games-grid" id="catalogGamesGrid">
+                <!-- Игры будут загружены через CSS, но для демонстрации используем HTML -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__bottom">
+                <p>© 2025 BestGames — Каталог игр</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        /* Стили для каталога */
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 28px;
+        }
+        @media (max-width: 768px) {
+            .games-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 480px) {
+            .games-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+
+    <script>
+        // Минимальный JS только для фильтрации (демо)
+        function filterGames(genre) {
+            const cards = document.querySelectorAll('.game-card');
+            cards.forEach(card => {
+                const cardGenre = card.getAttribute('data-genre');
+                if (genre === 'all' || cardGenre === genre) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+        
+        function filterGamesByPrice(priceRange) {
+            const cards = document.querySelectorAll('.game-card');
+            cards.forEach(card => {
+                const price = parseFloat(card.getAttribute('data-price'));
+                if (priceRange === 'all') {
+                    card.style.display = 'block';
+                } else if (priceRange === '0-20' && price < 20) {
+                    card.style.display = 'block';
+                } else if (priceRange === '20-50' && price >= 20 && price <= 50) {
+                    card.style.display = 'block';
+                } else if (priceRange === '50+' && price > 50) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+    <div class="games-grid" style="max-width: 1280px; margin: 0 auto 48px; padding: 0 24px;">
+        <div class="game-card" data-genre="RPG" data-price="59.99">
+            <div class="game-card__img">🌌</div>
+            <div class="game-card__info">
+                <div class="game-card__title">Starfield</div>
+                <div class="game-card__genre">RPG | Bethesda</div>
+                <div class="rating">⭐⭐⭐⭐☆</div>
+                <div class="game-card__price">59.99 $</div>
+                <span class="btn btn--outline">Подробнее →</span>
+            </div>
+        </div>
+        <div class="game-card" data-genre="Shooter" data-price="49.99">
+            <div class="game-card__img">🔫</div>
+            <div class="game-card__info">
+                <div class="game-card__title">Call of Duty</div>
+                <div class="game-card__genre">Shooter | Activision</div>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <div class="game-card__price">49.99 $</div>
+                <span class="btn btn--outline">Подробнее →</span>
+            </div>
+        </div>
+        <div class="game-card" data-genre="Adventure" data-price="54.99">
+            <div class="game-card__img">⚡</div>
+            <div class="game-card__info">
+                <div class="game-card__title">Hogwarts Legacy</div>
+                <div class="game-card__genre">Adventure | Avalanche</div>
+                <div class="rating">⭐⭐⭐⭐☆</div>
+                <div class="game-card__price">54.99 $</div>
+                <span class="btn btn--outline">Подробнее →</span>
+            </div>
+        </div>
+        <div class="game-card" data-genre="RPG" data-price="49.99">
+            <div class="game-card__img">🐉</div>
+            <div class="game-card__info">
+                <div class="game-card__title">Baldur's Gate 3</div>
+                <div class="game-card__genre">RPG | Larian</div>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <div class="game-card__price">49.99 $</div>
+                <span class="btn btn--outline">Подробнее →</span>
+            </div>
+        </div>
+        <div class="game-card" data-genre="Simulator" data-price="39.99">
+            <div class="game-card__img">⚽</div>
+            <div class="game-card__info">
+                <div class="game-card__title">FIFA 24</div>
+                <div class="game-card__genre">Simulator | EA Sports</div>
+                <div class="rating">⭐⭐⭐☆☆</div>
+                <div class="game-card__price">39.99 $</div>
+                <span class="btn btn--outline">Подробнее →</span>
+            </div>
+        </div>
+        <div class="game-card" data-genre="Shooter" data-price="0">
+            <div class="game-card__img">🎯</div>
+            <div class="game-card__info">
+                <div class="game-card__title">Counter-Strike 2</div>
+                <div class="game-card__genre">Shooter | Valve</div>
+                <div class="rating">⭐⭐⭐⭐☆</div>
+                <div class="game-card__price">Бесплатно</div>
+                <span class="btn btn--outline">Подробнее →</span>
+            </div>
+        </div>
+        <div class="game-card" data-genre="RPG" data-price="19.99">
+            <div class="game-card__img">🐺</div>
+            <div class="game-card__info">
+                <div class="game-card__title">The Witcher 3</div>
+                <div class="game-card__genre">RPG | CD Projekt</div>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <div class="game-card__price">19.99 $</div>
+                <span class="btn btn--outline">Подробнее →</span>
+            </div>
+        </div>
+        <div class="game-card" data-genre="RPG" data-price="49.99">
+            <div class="game-card__img">⚔️</div>
+            <div class="game-card__info">
+                <div class="game-card__title">Elden Ring</div>
+                <div class="game-card__genre">RPG | FromSoftware</div>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <div class="game-card__price">49.99 $</div>
+                <span class="btn btn--outline">Подробнее →</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
