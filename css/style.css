@@ -423,7 +423,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     font-size: 14px;
 }
 
-/* ========== ПАРТНЁРЫ ========== */
+/* партнёры */
 .partners {
     display: flex;
     justify-content: space-around;
@@ -447,7 +447,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     opacity: 1;
 }
 
-/* ========== ПОИСК ========== */
+/* поиск */
 .search-section {
     margin: 40px 0;
 }
@@ -473,7 +473,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     border-color: var(--accent);
 }
 
-/* ========== ФОРМЫ ========== */
+/* форма */
 .form-group {
     margin-bottom: 20px;
 }
@@ -516,7 +516,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     height: 20px;
 }
 
-/* ========== СТРАНИЦА ВХОДА/РЕГИСТРАЦИИ ========== */
+/* вход */
 .auth-page {
     min-height: calc(100vh - 200px);
     display: flex;
@@ -569,7 +569,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     grid-column: span 2;
 }
 
-/* ========== ЛИЧНЫЙ КАБИНЕТ ========== */
+/* профиль */
 .profile-grid {
     display: grid;
     grid-template-columns: 1fr 1.5fr;
@@ -624,7 +624,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     margin-top: 20px;
 }
 
-/* ========== КАТАЛОГ ========== */
+/* каталог */
 .catalog-layout {
     display: flex;
     gap: 32px;
@@ -674,7 +674,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     text-align: center;
 }
 
-/* ========== АДМИН-ПАНЕЛЬ ========== */
+/* админ панель */
 .admin-page {
     min-height: calc(100vh - 200px);
     display: flex;
@@ -696,7 +696,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     margin-bottom: 32px;
 }
 
-/* ========== ПОДВАЛ ========== */
+/* подвал */
 .footer {
     background: var(--bg-secondary);
     margin-top: 80px;
@@ -737,7 +737,8 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     font-size: 14px;
 }
 
-/* ========== АДАПТИВНОСТЬ ========== */
+/* адаптив */
+/* планшеты*/
 @media (max-width: 768px) {
     .nav { display: none; }
     .burger { display: flex; }
@@ -756,6 +757,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     .slider__content { padding: 20px; }
 }
 
+/*мобилки*/
 @media (max-width: 480px) {
     .games-grid { grid-template-columns: 1fr; }
     .features { grid-template-columns: 1fr; }
@@ -765,6 +767,7 @@ h1, h2, h3, h4, .logo, .nav__link, .btn {
     .admin-card { padding: 24px; }
 }
 
+/*телефон*/
 @media (min-width: 1920px) {
     .container { max-width: 1600px; }
     .games-grid { grid-template-columns: repeat(5, 1fr); gap: 32px; }
